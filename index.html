@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kehadiran UPSRA 2025</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Login Page -->
+  <div id="loginPage" class="page">
+    <h2>Login Kehadiran UPSRA 2025</h2>
+    <input type="text" id="username" placeholder="User ID (cth: pengawasA)" autocomplete="username" />
+    <input type="password" id="password" placeholder="Kata Laluan" autocomplete="current-password" />
+    <button id="loginBtn">Masuk</button>
+    <p id="loginError" class="error"></p>
+    <p class="hint">Demo pengguna: <code>pengawasA / 1234</code>, <code>pengawasB / abcd</code>, <code>admin / admin123</code></p>
+  </div>
+
+  <!-- Attendance Page (Pengawas) -->
+  <div id="attendancePage" class="page hidden">
+    <h2 id="pusatTitle"></h2>
+    <form id="attendanceForm" class="list"></form>
+    <button id="saveBtn">Simpan Kehadiran</button>
+  </div>
+
+  <!-- Result Page (Pengawas) -->
+  <div id="resultPage" class="page hidden">
+    <h2>Senarai Murid Tidak Hadir</h2>
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Angka Giliran</th>
+          <th>Tarikh Tidak Hadir</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button id="logoutBtn1">Log Keluar</button>
+  </div>
+
+  <!-- Admin Page -->
+  <div id="adminPage" class="page hidden">
+    <h2>Rekod Ketidakhadiran (Admin)</h2>
+    <table id="adminTable">
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Angka Giliran</th>
+          <th>Pusat</th>
+          <th>Tarikh Tidak Hadir</th>
+          <th>Dicatat Oleh</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button id="logoutBtn2">Log Keluar</button>
+  </div>
+
+  <!-- Letak di hujung body + defer supaya DOM siap -->
+  <script type="module" defer src="script.js"></script>
+</body>
+</html>
